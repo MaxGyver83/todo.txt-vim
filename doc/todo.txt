@@ -56,13 +56,20 @@ date of creation: >
   r - replace existing date (default)
   n - do nothing
 
-                                                      *'g:todo_load_python'*
+                                                        *'g:todo_load_python'*
 Specify if the plugin should load the python module. Useful if you use Neovim
 for example or if perhaps you just don't have/want python for vim: >
   let g:todo_load_python = 1
 <
   1 - Load (default)
   0 - Don't load
+
+                                                        *'g:todo_no_mappings'*
+Specify if the plugin should skip loading the default key mappings:
+  let g:todo_no_mappings = 1
+<
+  0 - Load mappings (default)
+  1 - No mappings
 
                                                       *'g:todo_done_filename'*
 Specify a custom filename for completed todo entries to be archived to. Useful

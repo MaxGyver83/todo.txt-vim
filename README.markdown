@@ -48,6 +48,11 @@ Mark as done:
 `<localleader>X`   Mark all tasks as done  
 `<localleader>D`   Move completed tasks to done.txt  
 
+If you only want the syntax highlighting but no mappings,
+you can add the following line to your .vimrc file:
+
+    let g:todo_no_mappings = 1
+
 This plugin detects any text file with the name todo.txt or done.txt with an optional prefix that ends in a period (e.g. second.todo.txt, example.done.txt).
 
 If you want the help installed, run ":helptags ~/.vim/doc" inside vim after having copied the files.
